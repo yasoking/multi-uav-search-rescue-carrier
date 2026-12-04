@@ -1,0 +1,38 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary CAD files
+~$*
+*.bak
+*.tmp
+*.swp
+
+# Build artifacts
+build/
+dist/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Simulation temporary files
+*.log
+*.cache
+*.lock
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
